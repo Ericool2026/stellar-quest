@@ -32,6 +32,10 @@ legend,label[for]{display:block;font-size:14px;letter-spacing:.07em;font-weight:
 .versions b{font:800 .83em/1.1 system-ui,sans-serif;padding:4px 6px;border-radius:6px;background:#263f64;color:#bfd5ff}
 .versions input:checked+span b{background:#75e2ff;color:#052956}
 .versions span:hover{border-color:#83dfff}
+.codeRow{display:flex;align-items:center;justify-content:space-between;margin:-6px 0 5px}
+.codeRow label{margin:0}
+.quality{display:flex;align-items:center;gap:7px;min-height:34px;color:#c6ecff;cursor:pointer;font-size:14px}
+.quality input{width:17px;height:17px;accent-color:#73dfff;margin:0;cursor:pointer}
 .entry{display:flex;border-radius:13px;background:#050e26;border:1px solid #395780;overflow:hidden}
 .entry:focus-within{border-color:#69ddff;box-shadow:0 0 0 2px #69ddff30}
 .entry:has([aria-invalid=true]){border-color:#ff9386}

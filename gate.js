@@ -108,6 +108,7 @@
     }
   }
   function launch(index, game) {
+    window.STELLAR_SMOOTH = document.querySelector('#smooth')?.checked !== false;
     const target = getURL(index.version + '/');
     target.hash = location.hash;
     history.replaceState(null, '', target);
@@ -154,7 +155,7 @@
     busy(true);
     message.textContent = '正在验证试玩码…';
     try {
-      const bytes = await download(version + '/launch.bin');
+      const bytes = await download(version + '/launch.bin?v=2');
       const key = await derive(code, bytes.subarray(0,16));
       code = '';
       let plain;

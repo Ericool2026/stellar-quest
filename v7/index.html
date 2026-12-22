@@ -9,8 +9,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' blob: 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src blob: data:; img-src data: blob:; media-src blob: data:; connect-src 'self' blob: data:;">
 <title>星际先锋 V7 · 邀请试玩</title>
 <link rel="icon" href="data:,">
-<link id="gateStyles" rel="stylesheet" href="../gate.css">
-<script defer src="../gate.js"></script>
+<link id="gateStyles" rel="stylesheet" href="../gate.css?v=2">
+<script defer src="../gate.js?v=2"></script>
 </head>
 <body>
 <svg class="sky" width="100%" height="100%" aria-hidden="true">
@@ -59,7 +59,10 @@
         <label><input type="radio" name="version" value="v7" checked><span><b>V7</b>飞行学院</span></label>
         <label><input type="radio" name="version" value="v6" ><span><b>V6</b>星球游乐场</span></label>
       </div>
-      <label for="code">试玩码</label>
+      <div class="codeRow">
+        <label for="code">试玩码</label>
+        <label class="quality"><input id="smooth" type="checkbox" checked>流畅优先</label>
+      </div>
       <div class="entry">
         <input id="code" type="password" placeholder="粘贴或输入试玩码" autocomplete="off" maxlength="80" spellcheck="false" autocapitalize="characters" aria-describedby="message" required>
         <button id="reveal" type="button" aria-label="显示试玩码" aria-pressed="false">
