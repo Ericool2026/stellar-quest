@@ -66,3 +66,8 @@ footer{margin:23px 0 0;color:#acc2e1;font-size:13px;letter-spacing:.025em}
   main{width:min(96%,870px);display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:0 4vw}
   header{margin:0}form{grid-column:2;grid-row:1/3}footer{margin:0;align-self:start;font-size:12px}
   .versions{margin-bottom:14px}.versions span{padding:12px 0}#start{margin-top:16px;padding:11px}#message{min-height:32px}}
+
+#resume{margin:0 auto 20px;padding:12px 30px;min-height:44px;border-radius:12px;color:#452402;background:#ffcd5e;font-weight:750}
+#resume:not([hidden]){display:block}
+form[aria-busy=true] #message{padding:6px 0;font-size:13px;font-variant-numeric:tabular-nums}
+@media(max-height:640px){body:has(form[aria-busy=true]) .planet{display:none}}

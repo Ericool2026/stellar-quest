@@ -9,8 +9,9 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' blob: 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src blob: data:; img-src data: blob:; media-src blob: data:; connect-src 'self' blob: data:;">
 <title>星际先锋 · 邀请试玩</title>
 <link rel="icon" href="data:,">
-<link id="gateStyles" rel="stylesheet" href="./gate.css?v=2">
-<script defer src="./gate.js?v=2"></script>
+<link id="gateStyles" rel="stylesheet" href="./gate.css?v=3">
+<script defer src="./transfer.js?v=3"></script>
+<script defer src="./gate.js?v=3"></script>
 </head>
 <body>
 <svg class="sky" width="100%" height="100%" aria-hidden="true">
@@ -76,9 +77,10 @@
     </fieldset>
     <progress max="1" hidden aria-label="游戏加载进度"></progress>
     <p id="message" role="status" aria-live="polite"></p>
+    <button id="resume" type="button" hidden>继续加载</button>
     <noscript>请开启 JavaScript 后再试玩。</noscript>
   </form>
-  <footer>两个版本的进度分别保存在当前浏览器中</footer>
+  <footer>首次进入首页约需 6 MB，两个版本独立存档</footer>
 </main>
 </body>
 </html>
