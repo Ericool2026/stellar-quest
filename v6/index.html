@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#081333">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' blob: 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src blob: data:; img-src data: blob:; media-src blob: data:; connect-src 'self' blob: data:;">
+<title>星际先锋 V6 · 邀请试玩</title>
+<link rel="icon" href="data:,">
+<link id="gateStyles" rel="stylesheet" href="../gate.css">
+<script defer src="../gate.js"></script>
+</head>
+<body>
+<svg class="sky" width="100%" height="100%" aria-hidden="true">
+  <defs>
+    <pattern id="stars" width="316" height="260" patternUnits="userSpaceOnUse">
+      <path fill="#d6faff" d="M46 29l1.4 6.6L54 37l-6.6 1.4L46 45l-1.4-6.6L38 37l6.6-1.4Z"/>
+      <g fill="#8edaff"><circle cx="10" cy="170" r="1"/><circle cx="214" cy="14" r="1.1"/>
+        <circle cx="84" cy="115" r="1.6"/><circle cx="259" cy="155" r=".8"/><circle cx="158" cy="176" r="1.2"/>
+        <circle cx="121" cy="242" r="1"/><circle cx="175" cy="84" r=".8"/><circle cx="286" cy="57" r="1.5"/></g>
+      <g fill="#fff"><circle cx="18" cy="81" r="1.1"/><circle cx="112" cy="50" r=".8"/>
+        <circle cx="236" cy="90" r="1"/><circle cx="185" cy="121" r=".6"/><circle cx="298" cy="235" r="1"/>
+        <circle cx="79" cy="188" r=".7"/><circle cx="215" cy="208" r="1.7"/><circle cx="35" cy="222" r="1.2"/></g>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#stars)"/>
+</svg>
+<main>
+  <header>
+    <svg class="planet" viewBox="0 0 164 97" aria-hidden="true" fill="none">
+      <defs>
+        <radialGradient id="orb" cx=".3" cy=".18" r=".85">
+          <stop stop-color="#fff9b1"/><stop offset=".38" stop-color="#ffbd56"/>
+          <stop offset=".75" stop-color="#f47759"/><stop offset="1" stop-color="#ba426e"/>
+        </radialGradient>
+        <clipPath id="disk"><circle cx="82" cy="48" r="37"/></clipPath>
+      </defs>
+      <g transform="rotate(-23 82 48)">
+        <ellipse cx="82" cy="48" rx="75" ry="13" stroke="#7bc5ff" stroke-width="5"/>
+        <circle cx="82" cy="48" r="37" fill="url(#orb)"/>
+        <g clip-path="url(#disk)">
+          <path d="M43 28q36 13 79 1M43 65q36 15 79 2" stroke="#fff5b1" stroke-width="7" opacity=".42"/>
+          <path d="M39 40q40 14 88 0" stroke="#da5456" stroke-width="4" opacity=".32"/>
+        </g>
+        <path d="M7 48a75 13 0 0 0 150 0" stroke="#c2f6ff" stroke-width="6"/>
+        <path d="M25 59q50 15 116-1" stroke="#69bcff" stroke-width="2.5"/>
+      </g>
+      <path fill="#ffe091" d="M32 8l2.5 10.5L45 21l-10.5 2.5L32 34l-2.5-10.5L19 21l10.5-2.5ZM137 58l1.8 7.2L146 67l-7.2 1.8L137 76l-1.8-7.2L128 67l7.2-1.8Z"/>
+    </svg>
+    <h1>星际先锋</h1>
+    <p lang="en">STELLAR QUEST</p>
+  </header>
+  <form autocomplete="off">
+    <fieldset>
+      <legend>选择试玩版本</legend>
+      <div class="versions">
+        <label><input type="radio" name="version" value="v7" ><span><b>V7</b>飞行学院</span></label>
+        <label><input type="radio" name="version" value="v6" checked><span><b>V6</b>星球游乐场</span></label>
+      </div>
+      <label for="code">试玩码</label>
+      <div class="entry">
+        <input id="code" type="password" placeholder="粘贴或输入试玩码" autocomplete="off" maxlength="80" spellcheck="false" autocapitalize="characters" aria-describedby="message" required>
+        <button id="reveal" type="button" aria-label="显示试玩码" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M2 12Q6 5 12 5T22 12Q18 19 12 19T2 12Z"/><circle cx="12" cy="12" r="3"/>
+            <path class="slash" d="M4 3L20 21"/>
+          </svg>
+        </button>
+      </div>
+      <button id="start" type="submit">开始试玩</button>
+    </fieldset>
+    <progress max="1" hidden aria-label="游戏加载进度"></progress>
+    <p id="message" role="status" aria-live="polite"></p>
+    <noscript>请开启 JavaScript 后再试玩。</noscript>
+  </form>
+  <footer>两个版本的进度分别保存在当前浏览器中</footer>
+</main>
+</body>
+</html>
